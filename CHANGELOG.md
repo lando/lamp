@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated docs to reflect PHP 8.6 support
+
 ## v1.10.1 - [December 12, 2026](https://github.com/lando/lamp/releases/tag/v1.10.1)
 
 * Fixed MySQL 8.4 startup failure by removing hardcoded `mysql_native_password` authentication [lando/mysql#69](https://github.com/lando/mysql/issues/69)
