@@ -1,5 +1,6 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated to [@lando/php@1.13.1](https://github.com/lando/php/releases/tag/v1.13.1) to fix MariaDB 11 client `ERROR 2026` TLS errors when tools such as Drush pass `--defaults-file`
 * Updated docs to reflect PHP 8.6 support
 
 ## v1.10.1 - [December 12, 2026](https://github.com/lando/lamp/releases/tag/v1.10.1)
